@@ -1,0 +1,43 @@
+#counth1 {
+    display: block;
+    text-align: center;
+    font-size: 7em;
+    font-family: Helvetica;
+    margin: 0;
+}
+
+#btnContainer {
+    text-align: center;
+}
+
+.buttons {
+    padding : 10px 20px;
+    font-size: 1.5em;
+    font-family: helvetica;
+    color : white;
+    background-color: hsl(283, 76%, 73%);
+    border-radius : 10px;
+    cursor : pointer;
+    transition: background-color 0.25s;
+}
+
+.buttons:hover{
+    background-color: hsl(283, 83%, 52%);
+}
+
+.red{
+    background-color: rgb(215, 101, 101);
+}
+
+.red:hover{
+    background-color: red;
+}
+.green{
+    background-color: rgb(114, 199, 114);
+}
+
+.green:hover{
+    background-color: green;
+}
+
+
